@@ -1,11 +1,3 @@
-FROM maven:latest As build
-
-WORKDIR /usr/app
-
-RUN git clone https://github.com/manojbelenits/SpringBootForDocker.git
-
-RUN mvn clean package -DskipTests
-
 FROM eclipse-temurin:17-jdk
 
 LABEL maintainer="Manoj M"
