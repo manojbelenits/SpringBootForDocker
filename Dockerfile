@@ -2,7 +2,7 @@ FROM maven:latest As build
 
 WORKDIR /usr/app
 
-COPY C:\Users\Belen ITS\Documents\SpringBoot\SpringBootForDocker
+RUN git clone https://github.com/manojbelenits/SpringBootForDocker.git
 
 RUN mvn clean package -DskipTests
 
